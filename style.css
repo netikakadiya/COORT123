@@ -663,7 +663,10 @@ a {
   gap: 15px;
   font-size: 11px;
 }
-
+.branding-description p {
+  font-size: 10px;
+  line-height: 1.5;
+}
 .campaign-description {
   gap: 5px;
   align-items: center;
@@ -706,7 +709,9 @@ a {
   .brand-layout > img {
     height: 150px;
   }
-
+.final-stop h2 {
+  color: var(--cream);
+}
   .final-stop {
     margin: 45px 12px 20px;
   }
