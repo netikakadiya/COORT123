@@ -577,10 +577,9 @@ a {
   left: 50%;
   transform: translate(-50%, -50%);
 }
-  .marquee-track span {
-    font-size: 18px;
-  }
-
+.marquee-track span {
+  font-size: 13px;
+}
   .section-wrap {
     padding: 30px 18px;
   }
@@ -602,13 +601,90 @@ a {
     font-size: 12px;
   }
 
-  .project-grid {
-  grid-template-columns: 1fr;
-  gap: 20px;
+ /* MOBILE PROJECT LAYOUTS */
+
+/* POSTERS */
+
+.project-grid:not(.paintings-grid):not(.printmaking-grid) {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
 }
 
-.project-grid img {
-  height: 230px;
+.project-grid:not(.paintings-grid):not(.printmaking-grid) img {
+  height: 180px;
+}
+
+/* PAINTINGS */
+
+.paintings-grid {
+  grid-template-columns: 1fr 1.3fr;
+  gap: 8px;
+}
+
+.paintings-grid img {
+  height: 200px;
+}
+
+/* PRINTMAKING */
+
+.printmaking-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.printmaking-grid img {
+  height: 160px;
+}
+
+/* BRANDING FIRST ROW */
+
+.branding-images {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.branding-images img {
+  height: 160px;
+}
+
+/* BRANDING SECOND ROW */
+
+.branding-bottom {
+  grid-template-columns: 1fr 1.3fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.branding-bottom > img {
+  height: 180px;
+}
+
+.branding-copy {
+  gap: 15px;
+  font-size: 11px;
+}
+
+.campaign-description {
+  gap: 5px;
+  align-items: center;
+}
+
+.campaign-description img {
+  width: 65px;
+  height: 80px;
+}
+  .campaign-text {
+  min-width: 0;
+}
+
+.campaign-description h3 {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.campaign-description p {
+  font-size: 14px;
+  letter-spacing: 1px;
 }
   figure img {
     height: 200px;
